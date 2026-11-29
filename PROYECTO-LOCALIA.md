@@ -11,6 +11,8 @@
 > - **Qué queda:** el código completo en `live/`, para recrearlo (ver `live/README.md`). No queda ningún recurso en AWS: máquinas, IPs, imagen, red, IAM, llaves y secretos fueron borrados.
 > - **Gasto total aproximado:** ~US$ 10.
 
+> **Proyecto EN PAUSA (29/11/2026).** Se borró todo en Hetzner para no pagar; quedan el código, los scripts para rearmarlo y un respaldo de usuarios y chats (ver `live/README.md`).
+
 > **Cambio de rumbo (04/10/2026): sin salidas por país.** Por decisión del dueño se deja de lado el modelo de "identidad por país" (túnel WireGuard + nodo de salida). Ahora **el cliente elige la ubicación de su PC entre las que ofrece el proveedor** y la PC sale a internet directo desde ahí, con su propia IP. El proveedor elegido es **Hetzner** (Alemania, Finlandia, EE.UU., Singapur; no tiene Latinoamérica, Israel ni España). Consecuencia: los sitios ven al cliente en el país donde está la PC, no en su país de origen. **En vivo en Hetzner desde el 04/10/2026:** https://localia.178-104-63-109.sslip.io (detalle en [`live/README.md`](live/README.md)). Las secciones 1 a 7 de abajo describen el modelo anterior y quedan como historia; el código de túneles sigue en el repo y se reactiva con `SALIDA=vpn`.
 
 ## Seguir desde otra compu (casa)

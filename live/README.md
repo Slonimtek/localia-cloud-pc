@@ -1,5 +1,7 @@
 # Localía · sistema en vivo
 
+> **EN PAUSA desde el 29/11/2026: la cuenta de Hetzner quedó en cero** (servidores, imagen, IPs, red, firewalls y llave borrados). Los datos del portal (usuarios y chats) están respaldados en `live/.secrets/respaldo-20261129/var-lib-localia.tgz` y en Parameter Store (`/localia/respaldo-portal-20261129-parte1` y `-parte2`, base64 en partes). Para volver: crear red/firewalls/portal y rearmar la imagen con los pasos de abajo; el token de Hetzner sigue en `/localia/hcloud-token`.
+>
 > **En vivo en Hetzner desde el 04/10/2026**, en modo directo (sin salidas por país) y con modo simple.
 > - **Portal:** https://localia.178-104-63-109.sslip.io (por invitación; accesos en Parameter Store `/localia/accesos`).
 > - **Qué hay:** servidor `localia-portal` (cx23, Núremberg), red privada `localia` (10.60.1.0/24), firewalls `localia-portal` y `localia-pc`, imagen `localia-pc-debian12-amd64-v6-simple` y una PC Mini de prueba.
